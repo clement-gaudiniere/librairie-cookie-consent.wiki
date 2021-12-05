@@ -2,12 +2,24 @@
 	<img alt="Logo de la librairie" src="https://raw.githubusercontent.com/clement-gaudiniere/librairie-cookie-consent/main/img/logo.png" width="200" />
 </p>
 
+
+<p align="center">
+  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="cc by-nc-sa 4.0" src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-525252.svg?labelColor=292929&logo=creative%20commons&style=for-the-badge" /></a>
+  <a href="https://github.com/clement-gaudiniere/librairie-cookie-consent/issues"><img alt="Issues" src="https://img.shields.io/github/issues/clement-gaudiniere/librairie-cookie-consent/librairie.svg?labelColor=292929&logo=git&style=for-the-badge" /></a><br>
+  <a href="https://github.com/clement-gaudiniere/librairie-cookie-consent/releases"><img alt="Releases" src="https://img.shields.io/github/v/release/clement-gaudiniere/librairie-cookie-consent?labelColor=292929&logoColor=white&logo=DocuSign&style=for-the-badge" /></a>
+  <a href="https://github.com/clement-gaudiniere/librairie-cookie-consent"><img alt="Forks" src="https://img.shields.io/github/forks/clement-gaudiniere/librairie-cookie-consent?style=for-the-badge&labelColor=292929&logo=Showpad&logoColor=white" /></a>
+  <a href="https://github.com/clement-gaudiniere/librairie-cookie-consent"><img alt="Stars" src="https://img.shields.io/github/stars/clement-gaudiniere/librairie-cookie-consent?style=for-the-badge&labelColor=292929&logo=Southwest-Airlines&logoColor=white" /></a>
+  <a href="https://github.com/clement-gaudiniere/librairie-cookie-consent"><img alt="Watchers" src="https://img.shields.io/github/watchers/clement-gaudiniere/librairie-cookie-consent?style=for-the-badge&labelColor=292929&logo=GitHub&logoColor=white" /></a>
+	
+</p>
+
 # librairie-cookie-consent
+Because the users' agreement counts.
+
 This easy-to-use library allows you to ask your users for feedback on various parameters that can be set directly in the code. For more information, see the README documentation. IMPORTANT NOTE: for use with jQuery.
 
-```
-In development, your contributions are welcome
-```
+[Demo](https://clement-gaudiniere.github.io/librairie-cookie-consent/)
+
 
 <details>
   <summary><b>Exemple</b></summary>
@@ -21,7 +33,15 @@ In development, your contributions are welcome
 	</p>
 </details>
 
-### How to use it?
+### How to install it ?
+
+You can download the entire library in three different ways:
+- via the library-cookie-consent <a href="https://github.com/clement-gaudiniere/librairie-cookie-consent/releases">release page</a>. 
+- via NPM : `npm install librairie-cookie-consent`
+- via Bower : <em>Not yet available</em>
+
+
+### How to use it ?
 
 Before starting any manipulation with the library, the CSS file `popupConsent.css`, the file `popupConsent.js` or `popupConsent.min.js`, and the jQuery framework must be included. For example, our `<head>` could look like this:
 ``` html
@@ -49,8 +69,9 @@ var cookieConsentOptions = {
 	textButtonConfigure : 'Configuring choices',
 	// The text of the save my options button
 	textButtonSave : 'Save choices',
-	// The text of the first parameter that the user can define in the "configuration" section.
+	// You can add as many permissions as you like. These permissions can be set in the "configuration" section.
 	authorization: [
+		// For each authorisation, you must specify its text and the name of its cookie.
 		{
 			textAuthorization: 'Allow access to geolocation data',
 			nameCookieAuthorization: 'autoriseGeolocation'
@@ -67,3 +88,5 @@ var cookieConsentOptions = {
 }
 popupConsent(cookieConsentOptions);
 ```
+
+
